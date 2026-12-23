@@ -1,5 +1,5 @@
 pydantic==2.12.4
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 openai==2.8.1
 types-requests==2.32.4.20250913
 aiosmtplib==5.0.0
